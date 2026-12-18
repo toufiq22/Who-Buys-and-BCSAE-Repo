@@ -1,0 +1,719 @@
+{
+ "audit": {
+  "sessions": 12330,
+  "buyers": 1908,
+  "conversion": 0.1547,
+  "missing_cells": 0,
+  "exact_duplicate_rows": 125,
+  "months_present": [
+   "Feb",
+   "Mar",
+   "May",
+   "June",
+   "Jul",
+   "Aug",
+   "Sep",
+   "Oct",
+   "Nov",
+   "Dec"
+  ]
+ },
+ "rq1_tests": {
+  "VisitorType": {
+   "chi2": 135.2519228192047,
+   "dof": 2,
+   "p": 4.269904152293867e-30,
+   "cramers_v": 0.10473460176130583
+  },
+  "Month": {
+   "chi2": 384.93476153599426,
+   "dof": 9,
+   "p": 2.2387855164805443e-77,
+   "cramers_v": 0.17669002313952925
+  },
+  "Weekend": {
+   "chi2": 10.390978319534856,
+   "dof": 1,
+   "p": 0.0012663251061221968,
+   "cramers_v": 0.029029976284465523
+  },
+  "SpecialDay": {
+   "chi2": 96.07690626757704,
+   "dof": 5,
+   "p": 3.5432443403841987e-19,
+   "cramers_v": 0.0882730163013622
+  },
+  "TrafficType": {
+   "chi2": 355.89340650331917,
+   "dof": 11,
+   "p": 1.371628154713931e-69,
+   "cramers_v": 0.16989415303735125
+  },
+  "Browser": {
+   "chi2": 22.55280596566904,
+   "dof": 8,
+   "p": 0.003988436403525474,
+   "cramers_v": 0.042767981487611254
+  },
+  "OperatingSystems": {
+   "chi2": 73.45742999592301,
+   "dof": 4,
+   "p": 4.222734367130227e-15,
+   "cramers_v": 0.07718560749605799
+  },
+  "Region": {
+   "chi2": 9.252751430579844,
+   "dof": 8,
+   "p": 0.3214249979076556,
+   "cramers_v": 0.027393902729961207
+  }
+ },
+ "behaviour": [
+  {
+   "variable": "PageValues",
+   "median_buyers": 16.758133555,
+   "median_nonbuyers": 0.0,
+   "mean_buyers": 27.264518194696016,
+   "mean_nonbuyers": 1.9759977673701787,
+   "zero_share_buyers": 0.19392033542976939,
+   "zero_share_nonbuyers": 0.8856265592016888,
+   "prob_superiority": 0.863294194630211,
+   "p_value": 0.0
+  },
+  {
+   "variable": "ExitRates",
+   "median_buyers": 0.016,
+   "median_nonbuyers": 0.028571429,
+   "mean_buyers": 0.019555168256813416,
+   "mean_nonbuyers": 0.04737827052648244,
+   "zero_share_buyers": 0.01781970649895178,
+   "zero_share_nonbuyers": 0.004029936672423719,
+   "prob_superiority": 0.29689800080220563,
+   "p_value": 1.1568241971827584e-175
+  },
+  {
+   "variable": "ProductRelated_Duration",
+   "median_buyers": 1109.90625,
+   "median_nonbuyers": 510.19,
+   "mean_buyers": 1876.2096148889045,
+   "mean_nonbuyers": 1069.9878091544426,
+   "zero_share_buyers": 0.006813417190775681,
+   "zero_share_nonbuyers": 0.0711955478794857,
+   "prob_superiority": 0.6729994745834786,
+   "p_value": 5.332268364164621e-128
+  },
+  {
+   "variable": "TotalPages",
+   "median_buyers": 32.0,
+   "median_nonbuyers": 18.0,
+   "mean_buyers": 52.38993710691824,
+   "mean_nonbuyers": 31.284206486279025,
+   "zero_share_buyers": 0.0,
+   "zero_share_nonbuyers": 0.0005757052389176742,
+   "prob_superiority": 0.6630822880320496,
+   "p_value": 5.454289299468168e-114
+  },
+  {
+   "variable": "ProductRelated",
+   "median_buyers": 29.0,
+   "median_nonbuyers": 16.0,
+   "mean_buyers": 48.2101677148847,
+   "mean_nonbuyers": 28.71464210324314,
+   "zero_share_buyers": 0.0031446540880503146,
+   "zero_share_nonbuyers": 0.003070427940894262,
+   "prob_superiority": 0.6584326434928209,
+   "p_value": 1.0524385772690994e-107
+  },
+  {
+   "variable": "Administrative",
+   "median_buyers": 2.0,
+   "median_nonbuyers": 0.0,
+   "mean_buyers": 3.393605870020964,
+   "mean_nonbuyers": 2.1177317213586644,
+   "zero_share_buyers": 0.2693920335429769,
+   "zero_share_nonbuyers": 0.5041258875455766,
+   "prob_superiority": 0.6268006126775041,
+   "p_value": 1.3119317092531027e-77
+  },
+  {
+   "variable": "Administrative_Duration",
+   "median_buyers": 52.366666665,
+   "median_nonbuyers": 0.0,
+   "mean_buyers": 119.48324389431184,
+   "mean_nonbuyers": 73.74011116864949,
+   "zero_share_buyers": 0.28721174004192873,
+   "zero_share_nonbuyers": 0.5138169257340242,
+   "prob_superiority": 0.6234825882355781,
+   "p_value": 4.672260904769867e-74
+  },
+  {
+   "variable": "SecPerProductPage",
+   "median_buyers": 35.7981874680851,
+   "median_nonbuyers": 27.45097222291667,
+   "mean_buyers": 41.99951644497494,
+   "mean_nonbuyers": 36.83441958719478,
+   "zero_share_buyers": 0.006813417190775681,
+   "zero_share_nonbuyers": 0.0711955478794857,
+   "prob_superiority": 0.618855196453881,
+   "p_value": 2.0280599705145104e-61
+  },
+  {
+   "variable": "BounceRates",
+   "median_buyers": 0.0,
+   "median_nonbuyers": 0.004255319,
+   "mean_buyers": 0.005117152640461215,
+   "mean_nonbuyers": 0.0253172321978507,
+   "zero_share_buyers": 0.5429769392033543,
+   "zero_share_nonbuyers": 0.43005181347150256,
+   "prob_superiority": 0.3865534305555053,
+   "p_value": 1.832770059117907e-61
+  },
+  {
+   "variable": "Informational",
+   "median_buyers": 0.0,
+   "median_nonbuyers": 0.0,
+   "mean_buyers": 0.7861635220125787,
+   "mean_nonbuyers": 0.45183266167722125,
+   "zero_share_buyers": 0.6787211740041929,
+   "zero_share_nonbuyers": 0.8063711379773556,
+   "prob_superiority": 0.5650658560930011,
+   "p_value": 1.2027813960741891e-36
+  },
+  {
+   "variable": "Informational_Duration",
+   "median_buyers": 0.0,
+   "median_nonbuyers": 0.0,
+   "mean_buyers": 57.61142665093658,
+   "mean_nonbuyers": 30.236237228827292,
+   "zero_share_buyers": 0.7038784067085954,
+   "zero_share_nonbuyers": 0.82345039339858,
+   "prob_superiority": 0.5619023437358563,
+   "p_value": 1.4090385051061033e-35
+  }
+ ],
+ "logit_with_PV": [
+  {
+   "index": "log PageValues (per SD)",
+   "odds_ratio": 4.149194368947784,
+   "ci_low": 3.9009034092058266,
+   "ci_high": 4.413288950113459,
+   "p_value": 0.0
+  },
+  {
+   "index": "ExitRates (per SD)",
+   "odds_ratio": 0.5635646539508175,
+   "ci_low": 0.46801536512198294,
+   "ci_high": 0.6786211369362294,
+   "p_value": 1.4478688337935335e-09
+  },
+  {
+   "index": "log ProductRelated pages (per SD)",
+   "odds_ratio": 1.1724827068607029,
+   "ci_low": 1.0608170673283495,
+   "ci_high": 1.2959026963523501,
+   "p_value": 0.0018323286461868144
+  },
+  {
+   "index": "log seconds per product page (per SD)",
+   "odds_ratio": 0.9800953644627386,
+   "ci_low": 0.8703123867298548,
+   "ci_high": 1.1037265906908376,
+   "p_value": 0.7401114968274025
+  },
+  {
+   "index": "log Administrative pages (per SD)",
+   "odds_ratio": 0.8414037035971798,
+   "ci_low": 0.779986256994997,
+   "ci_high": 0.9076572645709985,
+   "p_value": 7.993094570973939e-06
+  },
+  {
+   "index": "log Informational pages (per SD)",
+   "odds_ratio": 1.0382190727991083,
+   "ci_low": 0.9751755000377815,
+   "ci_high": 1.1053383140594475,
+   "p_value": 0.24060480796252304
+  },
+  {
+   "index": "Near a special day (SpecialDay > 0)",
+   "odds_ratio": 0.9883431153751685,
+   "ci_low": 0.7113734056052365,
+   "ci_high": 1.373149608929242,
+   "p_value": 0.9442831941431478
+  },
+  {
+   "index": "Weekend",
+   "odds_ratio": 1.0629038919181228,
+   "ci_low": 0.9131772656365597,
+   "ci_high": 1.2371800371827628,
+   "p_value": 0.43098575320170796
+  },
+  {
+   "index": "New visitor (vs returning)",
+   "odds_ratio": 1.6961160943594271,
+   "ci_low": 1.387146743024743,
+   "ci_high": 2.0739044517179552,
+   "p_value": 2.611417366483021e-07
+  },
+  {
+   "index": "Other visitor type (vs returning)",
+   "odds_ratio": 1.183122089824399,
+   "ci_low": 0.4467392923595528,
+   "ci_high": 3.133321611441912,
+   "p_value": 0.7350610005127238
+  },
+  {
+   "index": "Month: Feb (vs May)",
+   "odds_ratio": 0.4370809007540749,
+   "ci_low": 0.12332687769306612,
+   "ci_high": 1.5490517345249746,
+   "p_value": 0.19982884352149188
+  },
+  {
+   "index": "Month: Mar (vs May)",
+   "odds_ratio": 1.1877179702966005,
+   "ci_low": 0.9060513275584774,
+   "ci_high": 1.5569470890427348,
+   "p_value": 0.2129049108459875
+  },
+  {
+   "index": "Month: June (vs May)",
+   "odds_ratio": 1.5172651648007294,
+   "ci_low": 0.8936386818062029,
+   "ci_high": 2.5760898976137017,
+   "p_value": 0.12268412370205571
+  },
+  {
+   "index": "Month: Jul (vs May)",
+   "odds_ratio": 2.3644430092511155,
+   "ci_low": 1.6181091362984517,
+   "ci_high": 3.455014633181897,
+   "p_value": 8.712552473977217e-06
+  },
+  {
+   "index": "Month: Aug (vs May)",
+   "odds_ratio": 2.161272980780918,
+   "ci_low": 1.4866887614438875,
+   "ci_high": 3.1419494238437737,
+   "p_value": 5.4070353391973544e-05
+  },
+  {
+   "index": "Month: Sep (vs May)",
+   "odds_ratio": 2.0706035297674488,
+   "ci_low": 1.445369592183373,
+   "ci_high": 2.966299416199064,
+   "p_value": 7.235715366907887e-05
+  },
+  {
+   "index": "Month: Oct (vs May)",
+   "odds_ratio": 1.8694289665088715,
+   "ci_low": 1.3408066628812094,
+   "ci_high": 2.6064642707790977,
+   "p_value": 0.0002247747835865686
+  },
+  {
+   "index": "Month: Nov (vs May)",
+   "odds_ratio": 3.8231882512860045,
+   "ci_low": 3.066556826359422,
+   "ci_high": 4.766508247663611,
+   "p_value": 9.42904388440676e-33
+  },
+  {
+   "index": "Month: Dec (vs May)",
+   "odds_ratio": 1.0435301954829468,
+   "ci_low": 0.7968150742435188,
+   "ci_high": 1.366634874369703,
+   "p_value": 0.7568631185987247
+  },
+  {
+   "index": "Traffic type 1 (vs 2)",
+   "odds_ratio": 0.7697109866935078,
+   "ci_low": 0.6294314145331246,
+   "ci_high": 0.941254264336555,
+   "p_value": 0.010780604454071379
+  },
+  {
+   "index": "Traffic type 3 (vs 2)",
+   "odds_ratio": 0.7108719469264857,
+   "ci_low": 0.5646284699453828,
+   "ci_high": 0.894993702630571,
+   "p_value": 0.003684222707193825
+  },
+  {
+   "index": "Traffic type 4 (vs 2)",
+   "odds_ratio": 0.8535811618281456,
+   "ci_low": 0.6534859814095727,
+   "ci_high": 1.114944804563812,
+   "p_value": 0.24539046602582915
+  },
+  {
+   "index": "Traffic type 6 (vs 2)",
+   "odds_ratio": 0.7314930908556458,
+   "ci_low": 0.49302537576446215,
+   "ci_high": 1.0853034514498825,
+   "p_value": 0.12035265761000302
+  },
+  {
+   "index": "Traffic type 8 (vs 2)",
+   "odds_ratio": 1.5948985901260067,
+   "ci_low": 1.1205284878187258,
+   "ci_high": 2.27009089053828,
+   "p_value": 0.009547485893693163
+  },
+  {
+   "index": "Traffic type 10 (vs 2)",
+   "odds_ratio": 1.1929869910999171,
+   "ci_low": 0.8552737656578163,
+   "ci_high": 1.664049592166544,
+   "p_value": 0.2986889773647262
+  },
+  {
+   "index": "Traffic type 13 (vs 2)",
+   "odds_ratio": 0.46050723933246884,
+   "ci_low": 0.31017668611463506,
+   "ci_high": 0.6836971538190852,
+   "p_value": 0.00012015947009219314
+  },
+  {
+   "index": "Traffic type other (vs 2)",
+   "odds_ratio": 1.229182586004729,
+   "ci_low": 0.9438403143355937,
+   "ci_high": 1.6007896746822559,
+   "p_value": 0.12574387165203396
+  }
+ ],
+ "logit_without_PV": [
+  {
+   "index": "ExitRates (per SD)",
+   "odds_ratio": 0.30786707021195486,
+   "ci_low": 0.25719064408497844,
+   "ci_high": 0.36852869690538104,
+   "p_value": 9.980351464895725e-38
+  },
+  {
+   "index": "log ProductRelated pages (per SD)",
+   "odds_ratio": 1.2603982741810527,
+   "ci_low": 1.1684561544779348,
+   "ci_high": 1.3595750285284454,
+   "p_value": 2.1187665015891226e-09
+  },
+  {
+   "index": "log seconds per product page (per SD)",
+   "odds_ratio": 1.4112556824332605,
+   "ci_low": 1.2854534831518496,
+   "ci_high": 1.549369640600909,
+   "p_value": 4.786215430744525e-13
+  },
+  {
+   "index": "log Administrative pages (per SD)",
+   "odds_ratio": 1.0738430866845587,
+   "ci_low": 1.01352611781747,
+   "ci_high": 1.1377496391542368,
+   "p_value": 0.01571422685854568
+  },
+  {
+   "index": "log Informational pages (per SD)",
+   "odds_ratio": 1.0500993800444582,
+   "ci_low": 0.9988429213119169,
+   "ci_high": 1.1039861067658343,
+   "p_value": 0.05554102526421576
+  },
+  {
+   "index": "Near a special day (SpecialDay > 0)",
+   "odds_ratio": 0.6667025353331827,
+   "ci_low": 0.5076620202968624,
+   "ci_high": 0.8755673122046254,
+   "p_value": 0.003549688089671592
+  },
+  {
+   "index": "Weekend",
+   "odds_ratio": 0.9964366075178512,
+   "ci_low": 0.8841058015133486,
+   "ci_high": 1.123039698531707,
+   "p_value": 0.9533538227103934
+  },
+  {
+   "index": "New visitor (vs returning)",
+   "odds_ratio": 1.4315585058649813,
+   "ci_low": 1.2337448216395286,
+   "ci_high": 1.6610888408763287,
+   "p_value": 2.2625493339915178e-06
+  },
+  {
+   "index": "Other visitor type (vs returning)",
+   "odds_ratio": 1.8725393535234383,
+   "ci_low": 1.003606236245212,
+   "ci_high": 3.493804147344152,
+   "p_value": 0.04869229231079053
+  },
+  {
+   "index": "Month: Feb (vs May)",
+   "odds_ratio": 0.2277369857016303,
+   "ci_low": 0.07139346534180302,
+   "ci_high": 0.7264549270463354,
+   "p_value": 0.012421467135086722
+  },
+  {
+   "index": "Month: Mar (vs May)",
+   "odds_ratio": 0.7248683456174805,
+   "ci_low": 0.5858857836097181,
+   "ci_high": 0.8968200512409698,
+   "p_value": 0.003049881249488948
+  },
+  {
+   "index": "Month: June (vs May)",
+   "odds_ratio": 0.9134060395364241,
+   "ci_low": 0.5967347564434475,
+   "ci_high": 1.3981263602511194,
+   "p_value": 0.6766730296553412
+  },
+  {
+   "index": "Month: Jul (vs May)",
+   "odds_ratio": 1.3788165618168178,
+   "ci_low": 1.017170114959436,
+   "ci_high": 1.8690434207420321,
+   "p_value": 0.03848496459469271
+  },
+  {
+   "index": "Month: Aug (vs May)",
+   "odds_ratio": 1.3058353592703875,
+   "ci_low": 0.977357386960224,
+   "ci_high": 1.744710796962769,
+   "p_value": 0.07106856575540849
+  },
+  {
+   "index": "Month: Sep (vs May)",
+   "odds_ratio": 1.3418205173125926,
+   "ci_low": 1.016336931963953,
+   "ci_high": 1.771540759816541,
+   "p_value": 0.038052808389474876
+  },
+  {
+   "index": "Month: Oct (vs May)",
+   "odds_ratio": 1.4419416330508443,
+   "ci_low": 1.1188884845536398,
+   "ci_high": 1.8582688997418657,
+   "p_value": 0.004684409648326548
+  },
+  {
+   "index": "Month: Nov (vs May)",
+   "odds_ratio": 1.8992415087898102,
+   "ci_low": 1.6036327365437395,
+   "ci_high": 2.249341901366086,
+   "p_value": 1.0764293457138423e-13
+  },
+  {
+   "index": "Month: Dec (vs May)",
+   "odds_ratio": 0.8071265551545485,
+   "ci_low": 0.6543449657423925,
+   "ci_high": 0.9955807871105673,
+   "p_value": 0.04535673165641568
+  },
+  {
+   "index": "Traffic type 1 (vs 2)",
+   "odds_ratio": 0.759433664443253,
+   "ci_low": 0.6445951794310869,
+   "ci_high": 0.8947313121372265,
+   "p_value": 0.0010029536823635981
+  },
+  {
+   "index": "Traffic type 3 (vs 2)",
+   "odds_ratio": 0.6329347719532068,
+   "ci_low": 0.5268311296875431,
+   "ci_high": 0.7604076581143803,
+   "p_value": 1.030623897244924e-06
+  },
+  {
+   "index": "Traffic type 4 (vs 2)",
+   "odds_ratio": 0.9673304424833867,
+   "ci_low": 0.7856775652952755,
+   "ci_high": 1.1909824415101335,
+   "p_value": 0.7542864137364248
+  },
+  {
+   "index": "Traffic type 6 (vs 2)",
+   "odds_ratio": 0.7726590763020033,
+   "ci_low": 0.5645770653921773,
+   "ci_high": 1.05743234145929,
+   "p_value": 0.10715211117843167
+  },
+  {
+   "index": "Traffic type 8 (vs 2)",
+   "odds_ratio": 1.417995630907226,
+   "ci_low": 1.0824522899311853,
+   "ci_high": 1.857552178488909,
+   "p_value": 0.011242627871709047
+  },
+  {
+   "index": "Traffic type 10 (vs 2)",
+   "odds_ratio": 1.1350543861338231,
+   "ci_low": 0.8733427179819637,
+   "ci_high": 1.4751923076185052,
+   "p_value": 0.3434963534172536
+  },
+  {
+   "index": "Traffic type 13 (vs 2)",
+   "odds_ratio": 0.4208592553388257,
+   "ci_low": 0.3011159047757454,
+   "ci_high": 0.5882203828996081,
+   "p_value": 4.0530027314719574e-07
+  },
+  {
+   "index": "Traffic type other (vs 2)",
+   "odds_ratio": 1.1578495463416902,
+   "ci_low": 0.946211726685462,
+   "ci_high": 1.4168240935459289,
+   "p_value": 0.15470213318862908
+  }
+ ],
+ "fit_with_PV": {
+  "n": 12330,
+  "pseudo_r2_mcfadden": 0.42357633990593835,
+  "auc_in_sample": 0.9192147456980014,
+  "aic": 6180.383870760314
+ },
+ "fit_without_PV": {
+  "n": 12330,
+  "pseudo_r2_mcfadden": 0.1398328567341517,
+  "auc_in_sample": 0.7592238057133615,
+  "aic": 9193.1005315703
+ },
+ "predictive_cv": {
+  "All 17 variables": {
+   "roc_auc_mean": 0.9327494871638482,
+   "roc_auc_sd": 0.004770150083726015,
+   "pr_auc_mean": 0.7455848972604192,
+   "pr_auc_sd": 0.016280746008734533
+  },
+  "All except PageValues": {
+   "roc_auc_mean": 0.7841466576303303,
+   "roc_auc_sd": 0.009594195816613563,
+   "pr_auc_mean": 0.37242413825991105,
+   "pr_auc_sd": 0.018411177578015234
+  },
+  "Browsing behaviour only (9 variables)": {
+   "roc_auc_mean": 0.9012388914388272,
+   "roc_auc_sd": 0.011140571751832322,
+   "pr_auc_mean": 0.7125322764382673,
+   "pr_auc_sd": 0.018463334161683748
+  },
+  "Browsing behaviour without PageValues (8)": {
+   "roc_auc_mean": 0.7409492762086951,
+   "roc_auc_sd": 0.00881879028560446,
+   "pr_auc_mean": 0.30290257964015577,
+   "pr_auc_sd": 0.007578843727408728
+  },
+  "PageValues only": {
+   "roc_auc_mean": 0.8573658057759314,
+   "roc_auc_sd": 0.009351753206908845,
+   "pr_auc_mean": 0.6076603160734958,
+   "pr_auc_sd": 0.025099251649529766
+  },
+  "Visitor and context only (8 variables)": {
+   "roc_auc_mean": 0.6820210176121917,
+   "roc_auc_sd": 0.0071599592455794175,
+   "pr_auc_mean": 0.2648363900767695,
+   "pr_auc_sd": 0.009405498881265904
+  }
+ },
+ "profiles_with_PV": [
+  {
+   "rule": "PageValues > 0.945 AND BounceRates \u2264 8.11e-05 AND PageValues > 22.4",
+   "sessions": 681,
+   "conversion": 0.8546255506607929,
+   "buyers": 582
+  },
+  {
+   "rule": "PageValues > 0.945 AND BounceRates > 8.11e-05 AND November",
+   "sessions": 491,
+   "conversion": 0.6069246435845214,
+   "buyers": 298
+  },
+  {
+   "rule": "PageValues > 0.945 AND BounceRates \u2264 8.11e-05 AND PageValues \u2264 22.4",
+   "sessions": 507,
+   "conversion": 0.5739644970414202,
+   "buyers": 291
+  },
+  {
+   "rule": "PageValues > 0.945 AND BounceRates > 8.11e-05 AND not November",
+   "sessions": 989,
+   "conversion": 0.35490394337714865,
+   "buyers": 351
+  },
+  {
+   "rule": "PageValues \u2264 0.945 AND November AND ProductRelated > 55.5",
+   "sessions": 447,
+   "conversion": 0.2371364653243848,
+   "buyers": 106
+  },
+  {
+   "rule": "PageValues \u2264 0.945 AND November AND ProductRelated \u2264 55.5",
+   "sessions": 1784,
+   "conversion": 0.08071748878923767,
+   "buyers": 144
+  },
+  {
+   "rule": "PageValues \u2264 0.945 AND not November AND Administrative > 0.5",
+   "sessions": 3386,
+   "conversion": 0.03484937979917307,
+   "buyers": 118
+  },
+  {
+   "rule": "PageValues \u2264 0.945 AND not November AND Administrative \u2264 0.5",
+   "sessions": 4045,
+   "conversion": 0.004449938195302843,
+   "buyers": 18
+  }
+ ],
+ "profiles_without_PV": [
+  {
+   "rule": "ExitRates \u2264 0.0286 AND November AND ProductRelated > 76.5",
+   "sessions": 491,
+   "conversion": 0.4908350305498982,
+   "buyers": 241
+  },
+  {
+   "rule": "ExitRates \u2264 0.0286 AND November AND ProductRelated \u2264 76.5",
+   "sessions": 1356,
+   "conversion": 0.2831858407079646,
+   "buyers": 384
+  },
+  {
+   "rule": "ExitRates \u2264 0.0286 AND not November AND ProductRelated_Duration > 308",
+   "sessions": 3995,
+   "conversion": 0.2132665832290363,
+   "buyers": 852
+  },
+  {
+   "rule": "ExitRates > 0.0286 AND Administrative > 0.5 AND ExitRates \u2264 0.0401",
+   "sessions": 904,
+   "conversion": 0.1670353982300885,
+   "buyers": 151
+  },
+  {
+   "rule": "ExitRates \u2264 0.0286 AND not November AND ProductRelated_Duration \u2264 308",
+   "sessions": 1004,
+   "conversion": 0.09262948207171315,
+   "buyers": 93
+  },
+  {
+   "rule": "ExitRates > 0.0286 AND Administrative > 0.5 AND ExitRates > 0.0401",
+   "sessions": 856,
+   "conversion": 0.08761682242990654,
+   "buyers": 75
+  },
+  {
+   "rule": "ExitRates > 0.0286 AND Administrative \u2264 0.5 AND ProductRelated_Duration > 149",
+   "sessions": 1835,
+   "conversion": 0.05286103542234333,
+   "buyers": 97
+  },
+  {
+   "rule": "ExitRates > 0.0286 AND Administrative \u2264 0.5 AND ProductRelated_Duration \u2264 149",
+   "sessions": 1889,
+   "conversion": 0.007940709370037057,
+   "buyers": 15
+  }
+ ]
+}
